@@ -1,7 +1,5 @@
 # Zomato Data Analysis using Python
 
-This project is based on the [GeeksforGeeks tutorial](https://www.geeksforgeeks.org/data-analysis/zomato-data-analysis-using-python/) for analyzing Zomato restaurant data.
-
 ## Project Structure
 - `data/`: Contains the dataset `Zomato-data-.csv`.
 - `analysis.py`: Main Python script for data cleaning, exploration, and visualization.
